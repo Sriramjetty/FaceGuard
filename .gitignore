@@ -1,0 +1,6 @@
+venv/
+faces/
+*.yml
+*.db
+*.key
+.env
